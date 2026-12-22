@@ -137,7 +137,7 @@
 
 ## 🧑‍💻 Summary
 
-Backend Engineer with **2+ years of hands-on experience** building scalable and secure backend systems using **Laravel** and **WordPress/WooCommerce**.
+Backend Engineer with **3+ years of hands-on experience** building scalable and secure backend systems using **Laravel** and **WordPress/WooCommerce**.
 
 I specialize in:
 
